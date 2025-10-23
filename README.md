@@ -36,10 +36,8 @@ growth-2025/
 3. Project 3 — Performance Showcase (Week 4)
 4. Testing Integration (Week 5)
 5. Performance Audit (Week 6)
-   [Note]
-
-- Run npm run build + npm run analyze.
-- Commit: [chapter-2-p1]: tests added.
-- Store results in /frontend/tests/perf-results.md.
+   - Run npm run build + npm run analyze.
+   - Commit: [chapter-2-p1]: tests added.
+   - Store results in /frontend/tests/perf-results.md.
 
 # Chapter 3: Advanced UI and Animation Systems
