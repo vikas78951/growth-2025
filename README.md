@@ -9,6 +9,7 @@ growth-2025/
 │   ├── notes/
 │   ├── projects/
 │   │   └── project1
+│   │   └── project2
 │   └── tests/
 │
 ├── dsa/
@@ -17,9 +18,14 @@ growth-2025/
 │   └── notes.md
 │
 ├── backend/
-│   ├── api/
-│   ├── db/
-│   └── scripts/
+│   │── notes/
+│   │── projects/
+│   │   └──project1
+│   │      ├── db
+│   │      ├── script
+│   │      ├── script
+│   │      └── service
+│   └── diagrams/
 │
 ├── reviews/
 │   ├── weekly.md
