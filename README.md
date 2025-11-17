@@ -6,19 +6,32 @@
 growth-2025/
 │
 ├── frontend/
-│   ├── notes/
+│   ├── notes/Note.md
 │   ├── projects/
 │   │   └── project1
 │   │   └── project2
 │   └── tests/
 │
+├── reactNative/
+│   ├── notes/Note.md
+│   ├── projects/
+│   │   └── project1
+│   │   └── project2
+│   └── tests/
+│
+├── devops/
+│   ├── notes/Note.md
+│   ├── topic/
+│   │   └── docker
+│   │   └── infra
+│
 ├── dsa/
+│   ├── notes/Note.md
 │   ├── patterns/
-│   ├── solved/
-│   └── notes.md
+│   └── solved/
 │
 ├── backend/
-│   │── notes/
+│   │── notes/Note.md
 │   │── projects/
 │   │   └──project1
 │   │      ├── db
