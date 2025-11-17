@@ -1,0 +1,23 @@
+### Backend + System Design
+
+- Nginx
+- Reverse proxy, rate limiting
+- JWT auth flow
+- API gateway role
+- Node.js architecture (Express vs Fastify)
+- Service boundaries
+- Request validation
+- Error model + logging
+- Postgres schema design, indexing, transactions
+- Mongo basics
+- Redis (cache + queues)
+- Kafka / RabbitMQ
+- REST standards
+- gRPC basics
+- Event-driven architecture
+- Docker deep
+- Kubernetes basics
+- CI/CD with GitHub Actions
+- Observability pipeline (logs → metrics → traces)
+- Saga, circuit breaker, retry/backoff, idempotency
+- Event sourcing basics
